@@ -9,6 +9,7 @@ export const HeroSection: React.FC = () => {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [date, setDate] = useState('');
+  const [dateFocused, setDateFocused] = useState(false);
   const [eventType, setEventType] = useState('Wedding / Reception');
   const [formError, setFormError] = useState('');
 
@@ -37,6 +38,7 @@ export const HeroSection: React.FC = () => {
           poster="/images/hero-poster.webp"
           className="w-full h-full object-cover object-center"
         >
+          <source src="/LandingHeroReel.mp4" type="video/mp4" />
           <source src="/LandingHeroSection.mp4" type="video/mp4" />
         </video>
 
@@ -181,11 +183,14 @@ export const HeroSection: React.FC = () => {
                   <option value="Corporate Event">Corporate Event</option>
                 </select>
                 <input
-                  type="date"
+                  type={date || dateFocused ? 'date' : 'text'}
+                  placeholder="Event Date"
                   value={date}
+                  onFocus={() => setDateFocused(true)}
+                  onBlur={() => setDateFocused(false)}
                   onChange={(e) => setDate(e.target.value)}
                   aria-label="Preferred Event Date"
-                  className="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white text-xs sm:text-sm focus:outline-none focus:border-[#FFE5BF] [color-scheme:dark]"
+                  className="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/20 text-white placeholder:text-stone-300 text-xs sm:text-sm focus:outline-none focus:border-[#FFE5BF] [color-scheme:dark]"
                 />
               </div>
 
