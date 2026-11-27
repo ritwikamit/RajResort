@@ -26,7 +26,7 @@ export const HeroSection: React.FC = () => {
   return (
     <section className="relative min-h-[100dvh] flex flex-col justify-center overflow-hidden pt-24 pb-10 sm:pt-28 sm:pb-14 select-none">
       
-      {/* Background Media: Muted Looping Reel Video */}
+      {/* Background Media: Muted Looping Video */}
       <div className="absolute inset-0 z-0 overflow-hidden bg-black">
         <video
           autoPlay
@@ -37,18 +37,12 @@ export const HeroSection: React.FC = () => {
           poster="/images/hero-poster.webp"
           className="w-full h-full object-cover object-center"
         >
-          <source src="/LandingHeroReel.mp4" type="video/mp4" />
           <source src="/LandingHeroSection.mp4" type="video/mp4" />
         </video>
 
-        {/* Darker Ambient Scrim for high text contrast */}
-        <div className="absolute inset-0 z-[2] bg-gradient-to-b from-black/75 via-black/60 to-black/85 pointer-events-none" />
-        <div className="absolute inset-0 z-[2] bg-gradient-to-r from-black/75 via-black/45 to-black/35 pointer-events-none" />
+        {/* Subtle Scrim for text readability without washing out the video */}
+        <div className="absolute inset-0 z-[2] bg-gradient-to-b from-black/35 via-black/20 to-black/45 pointer-events-none" />
       </div>
-
-      {/* Lateral Side Edge Fades */}
-      <div className="absolute inset-y-0 left-0 w-8 sm:w-20 md:w-32 bg-gradient-to-r from-black/85 via-black/40 to-transparent z-[2] pointer-events-none" />
-      <div className="absolute inset-y-0 right-0 w-8 sm:w-20 md:w-32 bg-gradient-to-l from-black/85 via-black/40 to-transparent z-[2] pointer-events-none" />
 
       {/* Content Container: Left-aligned Copy + Transparent Quick Enquiry Box */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto">
