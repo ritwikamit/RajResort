@@ -1,17 +1,19 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Guest Feedback & Reviews | Raj Resort Patna',
+  title: {
+    absolute: 'Guest Reviews | Raj Resort Patna',
+  },
   description:
     'Share your celebration and wedding guest experience at Raj Resort Patna. Review our 3.5-acre lawns, AC banquet hall, catering, and hospitality on Google Maps.',
   alternates: {
-    canonical: 'https://rajresortpatna.com/feedback',
+    canonical: 'https://www.rajresortpatna.com/feedback',
   },
   openGraph: {
-    title: 'Guest Feedback & Reviews | Raj Resort Patna',
+    title: 'Guest Reviews | Raj Resort Patna',
     description:
       'Share your wedding and celebration experience at Raj Resort Patna. Post your rating and review on Google Maps.',
-    url: 'https://rajresortpatna.com/feedback',
+    url: 'https://www.rajresortpatna.com/feedback',
   },
 };
 

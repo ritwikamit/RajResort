@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 
 export const metadata: Metadata = {
-  title: 'Book Best Wedding Venue in Patna | Contact & Booking',
+  title: {
+    absolute: 'Contact Raj Resort Patna | Wedding Bookings',
+  },
   description:
-    'Book your date at Raj Resort Patna, premier wedding venue & banquet hall in Patna, Bihar. Call +91 7360800001 or WhatsApp for marriage hall dates, lawn booking & package inquiries.',
+    'Contact Raj Resort Patna to check wedding lawn and AC banquet hall availability. Call +91 7360800001 or WhatsApp our Patliputra desk to book your event.',
   keywords: [
     'Raj Resort Patna booking',
     'wedding venue in Patna contact',
@@ -14,20 +16,20 @@ export const metadata: Metadata = {
     'resort for marriage in Patna contact',
   ],
   alternates: {
-    canonical: 'https://rajresortpatna.com/contact',
+    canonical: 'https://www.rajresortpatna.com/contact',
   },
   openGraph: {
-    title: 'Book Best Wedding Venue in Patna | Contact Raj Resort Patliputra',
+    title: 'Contact Raj Resort Patna | Wedding Bookings',
     description:
       'Inquire about wedding lawn availability and booking dates at Raj Resort Patna. 24/7 reception desk at Kurji Mor, Patliputra, Patna.',
-    url: 'https://rajresortpatna.com/contact',
+    url: 'https://www.rajresortpatna.com/contact',
     siteName: 'Raj Resort Patna',
     images: [
       {
-        url: 'https://rajresortpatna.com/images/dedicated-pages/ContactReceptionHero.webp',
+        url: 'https://www.rajresortpatna.com/images/dedicated-pages/ContactReceptionHero.webp',
         width: 1200,
         height: 630,
-        alt: 'Raj Resort Patna - Booking Best Wedding Venue and Banquet Hall in Patna',
+        alt: 'Raj Resort Patna - Wedding Venue & Banquet Hall Reception Desk',
       },
     ],
     locale: 'en_IN',
@@ -35,10 +37,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Book Best Wedding Venue in Patna | Contact Raj Resort Patliputra',
+    title: 'Contact Raj Resort Patna | Wedding Bookings',
     description:
       'Inquire about wedding lawn availability and booking dates at Raj Resort Patna. 24/7 reception desk at Kurji Mor, Patliputra, Patna.',
-    images: ['https://rajresortpatna.com/images/dedicated-pages/ContactReceptionHero.webp'],
+    images: ['https://www.rajresortpatna.com/images/dedicated-pages/ContactReceptionHero.webp'],
   },
 };
 
@@ -51,8 +53,8 @@ export default function ContactLayout({
     <>
       <BreadcrumbSchema
         items={[
-          { name: 'Home', url: 'https://rajresortpatna.com' },
-          { name: 'Contact Reception & Booking', url: 'https://rajresortpatna.com/contact' },
+          { name: 'Home', url: 'https://www.rajresortpatna.com/' },
+          { name: 'Contact Reception & Booking', url: 'https://www.rajresortpatna.com/contact' },
         ]}
       />
       {children}

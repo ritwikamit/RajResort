@@ -8,12 +8,10 @@ export const StructuredData: React.FC = () => {
       // 1. Primary Event Venue & Lodging Business Entity
       {
         '@type': ['Resort', 'EventVenue', 'LodgingBusiness', 'Hotel'],
-        '@id': 'https://rajresortpatna.com/#venue',
-        name: 'Raj Resort - Best Resort in Patna',
+        '@id': 'https://www.rajresortpatna.com/#venue',
+        name: 'Raj Resort Patna',
         alternateName: [
-          'Raj Resort Patna',
           'Raj Resort',
-          'Best Resort in Patna',
           'Raj Resort Patliputra',
           'Raj Resort Wedding Lawn Patna',
           'Raj Resort Banquet Hall Patna',
@@ -22,14 +20,14 @@ export const StructuredData: React.FC = () => {
         ],
         keywords:
           'best resort in Patna, best resort in patna for wedding, best wedding resort in patna, Raj Resort Patna, wedding venue in Patna, best wedding venue in Patna, wedding resort in Patna, marriage hall in Patna, banquet hall in Patna, resort for marriage in Patna, wedding lawn in Patna, resort in Patna Bihar, resort near Kurjee Mor Patna, resort near P&M Mall Patna',
-        url: 'https://rajresortpatna.com',
-        logo: 'https://rajresortpatna.com/icon.png',
+        url: 'https://www.rajresortpatna.com/',
+        logo: 'https://www.rajresortpatna.com/icon.png',
         image: [
-          'https://rajresortpatna.com/images/og-image.jpg',
-          'https://rajresortpatna.com/images/spaces/starlit-celebration-lawn.webp',
-          'https://rajresortpatna.com/images/spaces/shahi-darbar-ac-banquet.webp',
-          'https://rajresortpatna.com/images/spaces/ganga-river-view-dining.webp',
-          'https://rajresortpatna.com/images/spaces/150-foot-floral-walkway.webp',
+          'https://www.rajresortpatna.com/images/og-image.jpg',
+          'https://www.rajresortpatna.com/images/spaces/starlit-celebration-lawn.webp',
+          'https://www.rajresortpatna.com/images/spaces/shahi-darbar-ac-banquet.webp',
+          'https://www.rajresortpatna.com/images/spaces/ganga-river-view-dining.webp',
+          'https://www.rajresortpatna.com/images/spaces/150-foot-floral-walkway.webp',
         ],
         description:
           'Raj Resort is rated the best resort in Patna for weddings, receptions, and luxury celebrations. A 3.5-acre property near Kurji Mor, Patliputra featuring open celebration lawns for 400 to 1,200+ guests, an AC banquet hall, Ganga River-view dining, 25+ guest rooms, and parking for 400+ cars.',
@@ -200,13 +198,13 @@ export const StructuredData: React.FC = () => {
       // 2. WebSite Entity
       {
         '@type': 'WebSite',
-        '@id': 'https://rajresortpatna.com/#website',
-        url: 'https://rajresortpatna.com',
+        '@id': 'https://www.rajresortpatna.com/#website',
+        url: 'https://www.rajresortpatna.com/',
         name: 'Raj Resort Patna',
         description:
           'Official website of Raj Resort Patna - Wedding lawns, banquet halls, Ganga River-view dining, and event spaces in Patliputra, Patna.',
         publisher: {
-          '@id': 'https://rajresortpatna.com/#venue',
+          '@id': 'https://www.rajresortpatna.com/#venue',
         },
         inLanguage: 'en-IN',
       },
@@ -214,7 +212,7 @@ export const StructuredData: React.FC = () => {
       // 3. FAQPage Entity for Answer Engine Optimization (AEO / GEO)
       {
         '@type': 'FAQPage',
-        '@id': 'https://rajresortpatna.com/#faq',
+        '@id': 'https://www.rajresortpatna.com/#faq',
         mainEntity: RESORT_DATA.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,

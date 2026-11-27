@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Header } from '@/components/Header';
 import { WeddingVenuesSection } from '@/components/WeddingVenuesSection';
 import { ContactEnquirySection } from '@/components/ContactEnquirySection';
@@ -50,10 +51,10 @@ export default function WeddingsPage() {
             Weddings & Celebrations
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white drop-shadow-lg leading-tight">
-            Wedding Lawns & Celebration Spaces
+            Wedding Venue &amp; Marriage Lawn in Patna
           </h1>
           <p className="mt-4 text-stone-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-sans font-normal drop-shadow-sm">
-            Host your wedding, sagai, or reception across our 3.5-acre property in Patliputra. With an open celebration lawn for 400 to 1,200+ guests, a 150-ft illuminated floral walkway, glass-walk bride and groom entry, themed Varmala stages, continuous generator backup, and parking for 400+ cars.
+            Host your wedding, sagai, or reception at our 3.5-acre wedding resort near Kurji Mor, Patliputra, Patna. Features an open celebration lawn for 400 to 1,200+ guests, the Shahi Darbar AC banquet hall, 25+ AC guest rooms, 150-ft illuminated floral walkway, continuous generator backup, and parking for 400+ cars.
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-6 text-xs text-stone-200 font-sans">
@@ -75,6 +76,32 @@ export default function WeddingsPage() {
 
       <main className="flex-1">
         <WeddingVenuesSection />
+
+        {/* Helpful Venue Evaluation Links */}
+        <section className="py-10 bg-[#FFF8EE] dark:bg-[#1E1411] border-t border-[#FFE5BF]/60 dark:border-[#352520]">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 dark:text-stone-100">
+                Evaluate Every Detail for Your Patna Wedding
+              </h2>
+              <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 mt-1">
+                Review our AC banquet hall, 25+ guest rooms, 400+ car parking, real wedding photos, and Kurji Mor route directions.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+              <Link href="/facilities" className="px-4 py-2 rounded-xl bg-white dark:bg-[#201714] border border-[#FFE5BF] dark:border-[#352520] text-xs font-semibold text-stone-800 dark:text-stone-100 hover:border-[#F62440] hover:text-[#F62440] transition-colors">
+                Banquet &amp; Rooms
+              </Link>
+              <Link href="/gallery" className="px-4 py-2 rounded-xl bg-white dark:bg-[#201714] border border-[#FFE5BF] dark:border-[#352520] text-xs font-semibold text-stone-800 dark:text-stone-100 hover:border-[#F62440] hover:text-[#F62440] transition-colors">
+                Wedding Photo Gallery
+              </Link>
+              <Link href="/location" className="px-4 py-2 rounded-xl bg-white dark:bg-[#201714] border border-[#FFE5BF] dark:border-[#352520] text-xs font-semibold text-stone-800 dark:text-stone-100 hover:border-[#F62440] hover:text-[#F62440] transition-colors">
+                Kurji Mor Directions
+              </Link>
+            </div>
+          </div>
+        </section>
+
         <FAQSection />
         <ContactEnquirySection />
       </main>

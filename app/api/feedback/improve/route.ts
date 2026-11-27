@@ -277,7 +277,7 @@ export async function POST(req: NextRequest) {
     };
 
     if (isOpenRouter) {
-      headers['HTTP-Referer'] = 'https://rajresortpatna.com';
+      headers['HTTP-Referer'] = 'https://www.rajresortpatna.com';
       headers['X-Title'] = 'Raj Resort Patna Feedback System';
     }
 

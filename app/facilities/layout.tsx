@@ -2,9 +2,11 @@ import type { Metadata } from 'next';
 import { BreadcrumbSchema } from '@/components/BreadcrumbSchema';
 
 export const metadata: Metadata = {
-  title: 'Banquet Hall in Patna | Function Hall & Event Venue',
+  title: {
+    absolute: 'Banquet Hall & Event Facilities in Patna | Raj Resort',
+  },
   description:
-    'Shahi Darbar AC banquet hall in Patna, family function venue & event spaces across 3.5 acres. Features function hall for 150-500 guests, party venue, Ganga River-view dining, 25+ AC rooms, and 400+ car parking in Patna, Bihar.',
+    'Explore Shahi Darbar AC banquet hall, Ganga River-view dining, 25+ guest rooms, 400+ car parking, and generator backup at Raj Resort Patna. Plan your event.',
   keywords: [
     'banquet hall in Patna',
     'banquet hall in Patna Bihar',
@@ -18,17 +20,17 @@ export const metadata: Metadata = {
     'birthday party venue in Patna',
   ],
   alternates: {
-    canonical: 'https://rajresortpatna.com/facilities',
+    canonical: 'https://www.rajresortpatna.com/facilities',
   },
   openGraph: {
-    title: 'Banquet Hall in Patna | Function Hall & Event Venue | Raj Resort Patna',
+    title: 'Banquet Hall & Event Facilities in Patna | Raj Resort',
     description:
-      'Shahi Darbar AC banquet hall in Patna, party venue & family function spaces across 3.5 acres. 400+ car parking, Ganga River-view dining, and continuous generator backup.',
-    url: 'https://rajresortpatna.com/facilities',
+      'Shahi Darbar AC banquet hall in Patna, party venue & family function spaces across 3.5 acres. 400+ car parking, Ganga River-view dining, and generator backup.',
+    url: 'https://www.rajresortpatna.com/facilities',
     siteName: 'Raj Resort Patna',
     images: [
       {
-        url: 'https://rajresortpatna.com/images/dedicated-pages/Venue&FacilitiesHero.webp',
+        url: 'https://www.rajresortpatna.com/images/dedicated-pages/Venue&FacilitiesHero.webp',
         width: 1200,
         height: 630,
         alt: 'Raj Resort Patna - AC Banquet Hall, Function Hall & Event Venue in Patna',
@@ -39,10 +41,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Banquet Hall in Patna | Function Hall & Event Venue | Raj Resort Patna',
+    title: 'Banquet Hall & Event Facilities in Patna | Raj Resort',
     description:
-      'Shahi Darbar AC banquet hall in Patna, party venue & family function spaces across 3.5 acres. 400+ car parking, Ganga River-view dining, and continuous generator backup.',
-    images: ['https://rajresortpatna.com/images/dedicated-pages/Venue&FacilitiesHero.webp'],
+      'Shahi Darbar AC banquet hall in Patna, party venue & family function spaces across 3.5 acres. 400+ car parking, Ganga River-view dining, and generator backup.',
+    images: ['https://www.rajresortpatna.com/images/dedicated-pages/Venue&FacilitiesHero.webp'],
   },
 };
 
@@ -55,8 +57,8 @@ export default function FacilitiesLayout({
     <>
       <BreadcrumbSchema
         items={[
-          { name: 'Home', url: 'https://rajresortpatna.com' },
-          { name: 'Venue Facilities & Infrastructure', url: 'https://rajresortpatna.com/facilities' },
+          { name: 'Home', url: 'https://www.rajresortpatna.com/' },
+          { name: 'Venue Facilities & Infrastructure', url: 'https://www.rajresortpatna.com/facilities' },
         ]}
       />
       {children}

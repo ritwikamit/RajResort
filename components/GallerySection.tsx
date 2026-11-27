@@ -134,9 +134,9 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ isLandingPage = 
                 <span className="text-[10px] uppercase tracking-widest font-semibold text-[#FFE5BF]">
                   {item.category}
                 </span>
-                <h4 className="font-serif text-sm sm:text-base font-bold line-clamp-2 mt-0.5 leading-snug">
+                <h3 className="font-serif text-sm sm:text-base font-bold line-clamp-2 mt-0.5 leading-snug">
                   {item.title}
-                </h4>
+                </h3>
               </div>
 
               {/* View Icon Button */}

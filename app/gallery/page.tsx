@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Header } from '@/components/Header';
 import { GallerySection } from '@/components/GallerySection';
 import { InstagramReelsSection } from '@/components/InstagramReelsSection';
@@ -66,6 +67,28 @@ export default function GalleryPage() {
               title="Featured Wedding Reels & Live Highlights"
               subtitle="Watch real couples, baraat arrivals, and evening celebrations filmed at Raj Resort Patna."
             />
+          </div>
+        </section>
+
+        {/* Wedding Enquiry CTA */}
+        <section className="py-10 bg-[#FFF8EE] dark:bg-[#1E1411] border-t border-[#FFE5BF]/60 dark:border-[#352520]">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 dark:text-stone-100">
+                Planning a Wedding or Family Celebration in Patna?
+              </h2>
+              <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 mt-1">
+                Explore our open celebration lawns and AC banquet hall or contact our desk for available dates.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+              <Link href="/weddings" className="px-4 py-2 rounded-xl bg-white dark:bg-[#201714] border border-[#FFE5BF] dark:border-[#352520] text-xs font-semibold text-stone-800 dark:text-stone-100 hover:border-[#F62440] hover:text-[#F62440] transition-colors">
+                Explore Wedding Lawns
+              </Link>
+              <Link href="/contact" className="px-5 py-2 rounded-xl bg-gradient-to-r from-[#F62440] to-[#D81B34] text-white text-xs font-semibold hover:opacity-95 transition-opacity">
+                Enquire for Wedding Dates
+              </Link>
+            </div>
           </div>
         </section>
       </main>

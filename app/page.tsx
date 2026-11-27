@@ -64,9 +64,9 @@ export default function Home() {
                 <span className="text-[11px] font-bold uppercase tracking-wider text-[#F62440] block">
                   Hospitality Group Sister Brand
                 </span>
-                <h3 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 dark:text-stone-100">
+                <h2 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 dark:text-stone-100">
                   Sheesh Mahal Resorts
-                </h3>
+                </h2>
                 <p className="text-xs sm:text-sm text-stone-700 dark:text-stone-300 max-w-xl leading-relaxed font-sans">
                   Proud sister brand of Raj Resort Patna. Experience our signature royal hospitality, luxury banquet lawns, and bespoke wedding celebrations at sheeshmahalresorts.com.
                 </p>

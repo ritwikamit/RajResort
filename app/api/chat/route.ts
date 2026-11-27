@@ -176,7 +176,7 @@ async function requestOpenRouter(apiKey: string, messagesPayload: { role: string
     headers: {
       'Content-Type': 'application/json',
       'Authorization': `Bearer ${apiKey.replace(/['"]/g, '').trim()}`,
-      'HTTP-Referer': 'https://rajresortpatna.com',
+      'HTTP-Referer': 'https://www.rajresortpatna.com',
       'X-Title': 'Raj Resort Patna Concierge',
     },
     body: JSON.stringify({

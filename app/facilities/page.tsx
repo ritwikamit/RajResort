@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { Header } from '@/components/Header';
 import { FacilitiesSection } from '@/components/FacilitiesSection';
 import { FAQSection } from '@/components/FAQSection';
@@ -48,16 +49,39 @@ export default function FacilitiesPage() {
             Comfort, Hospitality & Support
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white drop-shadow-lg leading-tight">
-            Facilities & Event Infrastructure
+            Banquet Hall &amp; Event Facilities in Patna
           </h1>
           <p className="mt-4 text-stone-200 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed font-sans font-normal drop-shadow-sm">
-            Everything your celebration needs across 3.5 acres in Patliputra. Dedicated on-site parking for 400+ cars, Ganga River-view dining area, 25+ air-conditioned guest rooms, continuous heavy-duty generator backup, and hospitality staff with hotel-management background.
+            Host weddings, receptions, engagements, and family functions across 3.5 acres in Patliputra, Patna. Features the Shahi Darbar AC banquet hall (150–500 guests), open celebration lawns (400–1,200+ guests), Ganga River-view dining, 25+ AC rooms, 400+ car parking, and 24/7 generator backup.
           </p>
         </div>
       </section>
 
       <main className="flex-1">
         <FacilitiesSection />
+
+        {/* Booking & Space Navigation Strip */}
+        <section className="py-10 bg-[#FFF8EE] dark:bg-[#1E1411] border-t border-[#FFE5BF]/60 dark:border-[#352520]">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+              <h2 className="font-serif text-xl sm:text-2xl font-bold text-stone-900 dark:text-stone-100">
+                Book Our Banquet Hall or Celebration Lawn
+              </h2>
+              <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 mt-1">
+                Check available dates for weddings, receptions, and family functions near Kurji Mor, Patna.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2.5 shrink-0">
+              <Link href="/weddings" className="px-4 py-2 rounded-xl bg-white dark:bg-[#201714] border border-[#FFE5BF] dark:border-[#352520] text-xs font-semibold text-stone-800 dark:text-stone-100 hover:border-[#F62440] hover:text-[#F62440] transition-colors">
+                Wedding Lawns
+              </Link>
+              <Link href="/contact" className="px-5 py-2 rounded-xl bg-gradient-to-r from-[#F62440] to-[#D81B34] text-white text-xs font-semibold hover:opacity-95 transition-opacity">
+                Enquire &amp; Book Dates
+              </Link>
+            </div>
+          </div>
+        </section>
+
         <FAQSection />
       </main>
 

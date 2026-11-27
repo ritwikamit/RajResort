@@ -386,9 +386,9 @@ export const InstagramReelsSection: React.FC<InstagramReelsSectionProps> = ({
               </div>
             </div>
             <div>
-              <h4 className="font-serif font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">
+              <h3 className="font-serif font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">
                 Follow @rajresortpatna for Daily Celebration Videos
-              </h4>
+              </h3>
               <p className="text-xs text-stone-600 dark:text-stone-300 font-sans mt-0.5">
                 Tag @rajresortpatna in your Baraat entries, stage moments, and wedding memories to get featured.
               </p>

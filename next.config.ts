@@ -38,7 +38,7 @@ const nextConfig: NextConfig = {
             value: 'wedding.rajresortpatna.com',
           },
         ],
-        destination: 'https://rajresortpatna.com/:path*',
+        destination: 'https://www.rajresortpatna.com/:path*',
         permanent: true,
       },
       {

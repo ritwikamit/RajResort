@@ -39,13 +39,13 @@ const greatVibes = Great_Vibes({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://rajresortpatna.com'),
+  metadataBase: new URL('https://www.rajresortpatna.com'),
   title: {
-    default: 'Raj Resort - Best Resort in Patna | Wedding Venue & Luxury Lawns',
-    template: '%s | Raj Resort - Best Resort in Patna',
+    default: 'Raj Resort Patna | Wedding & Event Venue',
+    template: '%s | Raj Resort Patna',
   },
   description:
-    'Raj Resort is rated the best resort in Patna for weddings, receptions, and luxury celebrations. A premier 3.5-acre resort near Kurji Mor & P&M Mall, Patliputra with starlit lawns, AC banquet hall, Ganga view dining, 25+ rooms, and 400+ car parking.',
+    'Raj Resort Patna is a 3.5-acre wedding and event venue near Kurji Mor with open lawns, AC banquet hall, 25+ rooms, and 400+ car parking. Book your dates.',
   keywords: [
     'best resort in Patna',
     'best resort in patna for wedding',
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
   creator: 'Raj Resort Patna',
   publisher: 'Raj Resort Patna',
   alternates: {
-    canonical: 'https://rajresortpatna.com',
+    canonical: 'https://www.rajresortpatna.com/',
   },
   icons: {
     icon: [
@@ -87,17 +87,17 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: 'Raj Resort - Best Resort in Patna | Weddings & Luxury Events',
+    title: 'Raj Resort Patna | Wedding & Event Venue',
     description:
-      'Discover the best resort in Patna for weddings and grand celebrations. 3.5-acre premier resort near Kurji Mor & P&M Mall with starlit celebration lawns for 400 to 1,200+ guests, AC banquet hall, Ganga River-view dining, and 400+ car parking.',
-    url: 'https://rajresortpatna.com',
+      'Raj Resort Patna is a 3.5-acre wedding and event venue near Kurji Mor with open lawns, AC banquet hall, 25+ rooms, and 400+ car parking. Book your dates.',
+    url: 'https://www.rajresortpatna.com/',
     siteName: 'Raj Resort Patna',
     images: [
       {
-        url: 'https://rajresortpatna.com/images/og-image.jpg',
+        url: 'https://www.rajresortpatna.com/images/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Raj Resort Patna - Best Resort in Patna for Weddings and Events',
+        alt: 'Raj Resort Patna - Wedding Venue & Celebration Lawns in Patna',
       },
     ],
     locale: 'en_IN',
@@ -105,10 +105,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Raj Resort - Best Resort in Patna | Weddings & Luxury Events',
+    title: 'Raj Resort Patna | Wedding & Event Venue',
     description:
-      'Discover the best resort in Patna for weddings and celebrations. 3.5 acres of starlit lawns, AC banquet hall, Ganga River-view dining, and 400+ car parking.',
-    images: ['https://rajresortpatna.com/images/og-image.jpg'],
+      'Raj Resort Patna is a 3.5-acre wedding and event venue near Kurji Mor with open lawns, AC banquet hall, 25+ rooms, and 400+ car parking. Book your dates.',
+    images: ['https://www.rajresortpatna.com/images/og-image.jpg'],
   },
   robots: {
     index: true,
@@ -152,10 +152,10 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
         <link rel="preload" as="image" href="/images/hero-poster.webp" type="image/webp" fetchPriority="high" />
         <meta name="theme-color" content="#FFFAF3" />
-        <meta property="og:image" content="https://rajresortpatna.com/images/og-image.jpg" />
+        <meta property="og:image" content="https://www.rajresortpatna.com/images/og-image.jpg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta name="twitter:image" content="https://rajresortpatna.com/images/og-image.jpg" />
+        <meta name="twitter:image" content="https://www.rajresortpatna.com/images/og-image.jpg" />
         <meta name="geo.position" content="25.6391525;85.1102531" />
         <meta name="geo.placename" content="Patliputra, Patna, Bihar, India" />
         <meta name="geo.region" content="IN-BR" />

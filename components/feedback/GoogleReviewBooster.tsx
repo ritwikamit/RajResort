@@ -930,9 +930,9 @@ export const GoogleReviewBooster: React.FC = () => {
             </div>
 
             {/* Resort Name & Luxury Subtitle */}
-            <h3 className="font-serif text-2xl font-bold tracking-wide text-stone-900 dark:text-stone-50 uppercase standee-ruby-text">
+            <h2 className="font-serif text-2xl font-bold tracking-wide text-stone-900 dark:text-stone-50 uppercase standee-ruby-text">
               Raj Resort Patna
-            </h3>
+            </h2>
             <p className="text-xs font-serif italic text-amber-800 dark:text-amber-300 mt-0.5 tracking-wider standee-gold-text">
               Grand Celebrations &amp; Royal Hospitality
             </p>
@@ -958,9 +958,9 @@ export const GoogleReviewBooster: React.FC = () => {
 
             {/* Counter Callout */}
             <div className="space-y-1 mb-4">
-              <h4 className="font-serif text-base font-bold text-stone-900 dark:text-stone-100">
+              <h3 className="font-serif text-base font-bold text-stone-900 dark:text-stone-100">
                 Loved Your Experience With Us?
-              </h4>
+              </h3>
               <p className="text-xs text-[#F62440] font-semibold standee-ruby-text">
                 Your Feedback Matters To Us • Share Your 5-Star Review
               </p>
